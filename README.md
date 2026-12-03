@@ -49,8 +49,8 @@ Every push to `main` republishes the site within a minute or two.
 
 ## Before launch
 
-- Create the mailbox `hello@prpdsales.com` (the "Book a demo" and Contact links send email there),
-  or change those links to a scheduling page.
+- Create the mailboxes `sales@prpdsales.com` ("Book a demo" buttons and the Contact page) and
+  `support@prpdsales.com` (Contact page), or change the demo links to a scheduling page.
 - Confirm each statistic and its source (see the footer list): the ~20% win rate and the ~50%
   "winging it" figures have no source yet.
 - Add Terms and Privacy pages here before the app moves to app.prpdsales.com (Google and Microsoft
