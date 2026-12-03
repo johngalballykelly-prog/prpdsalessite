@@ -1,0 +1,58 @@
+# PRPD Sales — marketing site
+
+The public website for **prpdsales.com**. Plain HTML and CSS, no build step: what's in this folder
+is exactly what gets published. The app itself will run separately at **app.prpdsales.com**.
+
+```
+index.html          the page
+styles.css          all styles (brand colors match the app)
+assets/favicon.svg  browser-tab icon
+CNAME               tells GitHub Pages which domain to serve (prpdsales.com)
+.nojekyll           tells GitHub Pages to publish the files as they are
+```
+
+## Preview locally
+
+```
+python3 -m http.server 4100
+```
+Then open http://localhost:4100.
+
+## Publish with GitHub Pages
+
+1. Create a new **public** repository on GitHub (for example `prpdsales-site`). GitHub Pages on a
+   private repository needs a paid plan.
+2. Push this folder to it:
+   ```
+   git remote add origin https://github.com/<you>/prpdsales-site.git
+   git push -u origin main
+   ```
+3. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
+   branch `main`, folder `/ (root)`. The custom domain field fills in from the `CNAME` file.
+4. Verify the domain for your GitHub account (**Settings → Pages → Add a domain**): GitHub gives you
+   a TXT record to add at GoDaddy. This stops anyone else's Pages site from claiming it.
+5. In **GoDaddy → My Products → prpdsales.com → DNS**, add:
+
+   | Type  | Name | Value                     |
+   |-------|------|---------------------------|
+   | A     | @    | 185.199.108.153           |
+   | A     | @    | 185.199.109.153           |
+   | A     | @    | 185.199.110.153           |
+   | A     | @    | 185.199.111.153           |
+   | CNAME | www  | `<you>.github.io`         |
+
+   Remove any GoDaddy "parked" A record or forwarding on `@` first. Don't touch MX or other TXT
+   records (email). Leave `app` free for the app.
+6. When GitHub shows the certificate is ready (up to an hour), tick **Enforce HTTPS**.
+
+Every push to `main` republishes the site within a minute or two.
+
+## Before launch
+
+- Create the mailbox `hello@prpdsales.com` (the "Book a demo" and Contact links send email there),
+  or change those links to a scheduling page.
+- Confirm each statistic and its source (see the footer list): the ~20% win rate and the ~50%
+  "winging it" figures have no source yet.
+- Add Terms and Privacy pages here before the app moves to app.prpdsales.com (Google and Microsoft
+  sign-in screens link to them), plus Microsoft's `/.well-known/microsoft-identity-association.json`
+  if prpdsales.com becomes the verified publisher domain.
