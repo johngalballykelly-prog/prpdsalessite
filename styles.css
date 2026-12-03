@@ -202,3 +202,27 @@ sup a { text-decoration: none; padding: 0 1px; }
 .contact-link { margin-top: 12px; font-size: 19px; font-weight: 650; text-decoration: none; overflow-wrap: anywhere; }
 .contact-link:hover { text-decoration: underline; }
 .footer-top nav a[aria-current="page"] { color: #fff; }
+
+/* Book a demo form (assets/demo.js) */
+.demo-dialog { width: min(600px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 0; border-radius: var(--radius); box-shadow: var(--shadow); color: var(--ink); background: var(--bg); }
+.demo-dialog::backdrop { background: rgba(20, 33, 61, 0.55); }
+.demo-body { padding: 32px; }
+.demo-body h2 { font-size: 26px; max-width: none; color: var(--navy); }
+.demo-lede { color: var(--muted); margin: 8px 0 20px; }
+.demo-close { position: absolute; top: 10px; right: 12px; background: none; border: 0; font-size: 28px; line-height: 1; color: var(--muted); cursor: pointer; padding: 6px 10px; border-radius: 8px; }
+.demo-close:hover { background: var(--bg-alt); color: var(--ink); }
+.demo-form { display: grid; gap: 14px; }
+.demo-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 560px) { .demo-row { grid-template-columns: 1fr; } .demo-body { padding: 24px 20px; } }
+.demo-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.demo-form .opt { font-weight: 400; color: var(--muted); }
+.demo-form input, .demo-form select, .demo-form textarea { font: inherit; font-size: 16px; color: var(--ink); background: #fff; border: 1px solid #c9d0dc; border-radius: 10px; padding: 10px 12px; width: 100%; }
+.demo-form input:focus, .demo-form select:focus, .demo-form textarea:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+.demo-form textarea { resize: vertical; }
+.demo-hp { position: absolute; left: -10000px; width: 1px; height: 1px; opacity: 0; }
+.demo-status { font-size: 14px; color: var(--muted); min-height: 1.2em; }
+.demo-status.err { color: var(--err); }
+.demo-submit { justify-self: start; cursor: pointer; }
+.demo-submit:disabled { opacity: 0.6; cursor: wait; }
+.demo-done .btn { cursor: pointer; }
+.demo-dialog [hidden] { display: none; }

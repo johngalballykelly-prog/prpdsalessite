@@ -56,3 +56,13 @@ Every push to `main` republishes the site within a minute or two.
 - Add Terms and Privacy pages here before the app moves to app.prpdsales.com (Google and Microsoft
   sign-in screens link to them), plus Microsoft's `/.well-known/microsoft-identity-association.json`
   if prpdsales.com becomes the verified publisher domain.
+
+## Demo request form
+
+Every "Book a demo" button (marked `data-demo`) opens a form (`assets/demo.js`) that's sent through
+[Formspree](https://formspree.io), which emails each request to the address set in the Formspree
+dashboard. That address never appears in the page.
+
+To turn it on, create the form in Formspree, then put its ID (the part after `/f/` in the form's
+endpoint) in `FORMSPREE_ID` at the top of `assets/demo.js` and push. While `FORMSPREE_ID` is empty,
+the buttons keep their plain links (scroll to the demo section, or email sales@).
