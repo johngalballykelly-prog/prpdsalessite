@@ -51,8 +51,7 @@ Every push to `main` republishes the site within a minute or two.
 
 - Create the mailboxes `sales@prpdsales.com` ("Book a demo" buttons and the Contact page) and
   `support@prpdsales.com` (Contact page), or change the demo links to a scheduling page.
-- Confirm each statistic and its source (see the footer list): the ~20% win rate and the ~50%
-  "winging it" figures have no source yet.
+- Every statistic has a source in the footer list; keep it that way when adding one.
 - Add Terms and Privacy pages here before the app moves to app.prpdsales.com (Google and Microsoft
   sign-in screens link to them), plus Microsoft's `/.well-known/microsoft-identity-association.json`
   if prpdsales.com becomes the verified publisher domain.
