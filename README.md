@@ -53,8 +53,13 @@ Every push to `main` republishes the site within a minute or two.
   `support@prpdsales.com` (Contact page), or change the demo links to a scheduling page.
 - Every statistic has a source in the footer list; keep it that way when adding one.
 - Add Terms and Privacy pages here before the app moves to app.prpdsales.com (Google and Microsoft
-  sign-in screens link to them), plus Microsoft's `/.well-known/microsoft-identity-association.json`
-  if prpdsales.com becomes the verified publisher domain.
+  sign-in screens link to them).
+
+## Microsoft publisher domain
+
+`.well-known/microsoft-identity-association.json` proves to Microsoft that prpdsales.com belongs to the
+PRPD Sales sign-in app (Entra app `08b0f71c-…`). Keep it; `.nojekyll` makes GitHub Pages serve the
+dot-folder. If the app is ever re-registered, put its new application ID here.
 
 ## Demo request form
 
