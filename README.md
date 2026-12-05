@@ -58,7 +58,7 @@ Every push to `main` republishes the site within a minute or two.
 ## Microsoft publisher domain
 
 `.well-known/microsoft-identity-association.json` proves to Microsoft that prpdsales.com belongs to the
-PRPD Sales sign-in app (Entra app `08b0f71c-…`). Keep it; `.nojekyll` makes GitHub Pages serve the
+PRPD Sales sign-in app (Entra app `5275c9d5-…`, registered in the prpdsales.com tenant). Keep it; `.nojekyll` makes GitHub Pages serve the
 dot-folder. If the app is ever re-registered, put its new application ID here.
 
 ## Demo request form
