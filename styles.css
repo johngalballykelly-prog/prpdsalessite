@@ -69,7 +69,9 @@ sup a { text-decoration: none; padding: 0 1px; }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; font-weight: 700; color: var(--blue); margin-bottom: 14px; }
 .hero .eyebrow { color: var(--mark); }
-.hero h1 { font-size: clamp(36px, 4.6vw, 56px); letter-spacing: -0.02em; }
+.hero h1:not(.eyebrow), .hero .hero-title { font-size: clamp(36px, 4.6vw, 56px); letter-spacing: -0.02em; }
+.hero .hero-title { margin: 0; font-weight: 700; line-height: 1.15; }
+.hero h1.eyebrow { line-height: 1.6; letter-spacing: 0.08em; }
 .lede { margin-top: 22px; font-size: 20px; color: #d4dcef; max-width: 36em; }
 .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
 @media (max-width: 960px) {
