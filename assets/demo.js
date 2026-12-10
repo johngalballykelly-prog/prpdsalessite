@@ -67,6 +67,7 @@ const FORMSPREE_ID = "meakjzqe"; // from formspree.io: the part after /f/ in the
     const b = e.target.closest("[data-demo]");
     if (!b) return;
     e.preventDefault();
+    if (typeof window.gtag === "function") window.gtag("event", "demo_form_open");
     open();
   });
   dlg.querySelector(".demo-close").onclick = close;
@@ -90,6 +91,10 @@ const FORMSPREE_ID = "meakjzqe"; // from formspree.io: the part after /f/ in the
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
         throw new Error(data.errors?.map((x) => x.message).join(" ") || "");
+      }
+      // Google Analytics: count a successful demo request (mark generate_lead as a key event in GA4).
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", { form_name: "demo_request", team_size: form.elements.team_size.value || "not given" });
       }
       dlg.querySelector(".demo-done-email").textContent = form.elements.email.value.trim();
       form.reset();
