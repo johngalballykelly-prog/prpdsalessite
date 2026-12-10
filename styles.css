@@ -240,3 +240,15 @@ sup a { text-decoration: none; padding: 0 1px; }
 .legal-body ul { padding-left: 22px; }
 .legal-body li { margin: 6px 0; }
 .demo-privacy { font-size: 13px; color: var(--muted, #5b6880); margin: 4px 0 0; }
+
+/* Sales call scoring page */
+.flow.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1000px) { .flow.four { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .flow.four { grid-template-columns: 1fr; } }
+.feature-h2 { font-size: clamp(26px, 3vw, 34px); color: var(--navy); margin-bottom: 0; }
+.faq { max-width: 820px; }
+.faq h3 { font-size: 19px; color: var(--navy); margin: 28px 0 8px; }
+.faq h3:first-child { margin-top: 0; }
+.faq p { margin: 0; color: var(--muted); }
+.more-link { font-weight: 650; text-decoration: none; }
+.more-link:hover { text-decoration: underline; }
