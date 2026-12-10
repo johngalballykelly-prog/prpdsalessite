@@ -35,6 +35,7 @@ const FORMSPREE_ID = "meakjzqe"; // from formspree.io: the part after /f/ in the
         <label><span>Anything we should know? <span class="opt">(optional)</span></span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
         <input type="hidden" name="_subject" value="PRPD Sales demo request">
         <input type="text" name="_gotcha" class="demo-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="demo-privacy">We use these details only to reply to your request and arrange your demo. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
         <p class="demo-status" role="status" aria-live="polite"></p>
         <button class="btn demo-submit" type="submit">Request a demo</button>
       </form>
